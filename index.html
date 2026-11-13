@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a0d15" />
+  <meta name="description" content="Portfolio of Salma Khaled — Computer Science and Data Science student building in AI, machine learning, data engineering and software development." />
+  <meta property="og:title" content="Salma Khaled | AI, Data & Software" />
+  <meta property="og:description" content="Selected projects in AI research, data engineering, mobile apps, cloud computing and full-stack development." />
+  <title>Salma Khaled — AI · Data · Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="projects.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="page-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="Salma Khaled, back to top"><span class="brand-symbol">S<span>.</span></span><span class="brand-name">SALMA KHALED</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+      <nav id="navLinks" class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+      </nav>
+      <a class="nav-cta" href="mailto:salma2021.khaled@gmail.com">Let's connect <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO INTERNSHIP OPPORTUNITIES <span class="eyebrow-line"></span> CAIRO, EGYPT</p>
+        <h1>Hi, I'm <em>Salma.</em><br />I build things that <span class="heading-outline">make sense</span> of data.</h1>
+        <p class="hero-description">Computer Science student specializing in Data Science at the German International University. Exploring where <strong>artificial intelligence, thoughtful engineering,</strong> and real-world impact meet.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↗</span></a><a class="button button-secondary" href="assets/Salma_Khaled_CV.docx" download>Download CV <span>↓</span></a></div>
+        <div class="hero-social"><a href="https://github.com/Salmakhaled204" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="mailto:salma2021.khaled@gmail.com">EMAIL ↗</a><span>SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-orbit orbit-three"></div>
+        <div class="art-core"><div class="core-monogram">SK</div><div class="core-sub">DESIGN · DEVELOP · DISCOVER</div></div>
+        <div class="floating-chip chip-ai"><span class="chip-icon">✳</span><span>ARTIFICIAL<br/>INTELLIGENCE</span></div>
+        <div class="floating-chip chip-data"><span class="chip-icon">⌁</span><span>DATA<br/>SCIENCE</span></div>
+        <div class="floating-chip chip-code"><span class="chip-icon">&lt;/&gt;</span><span>SOFTWARE<br/>ENGINEERING</span></div>
+        <div class="orbit-dot dot-a"></div><div class="orbit-dot dot-b"></div>
+      </div>
+      <div class="hero-bottom"><span class="index-tag">01 / INTRODUCTION</span><span>THINK CURIOUSLY. BUILD CAREFULLY.</span></div>
+    </section>
+    <section class="about section-shell section-divider" id="about">
+      <div class="section-label"><span>01</span> A LITTLE ABOUT ME</div>
+      <div class="about-layout"><h2>I like the space between <span>big ideas</span> and <span>working code.</span></h2><div class="about-right"><p>I'm a Data Science–specializing Computer Science undergraduate at <strong>German International University (GIU)</strong>, expected to graduate in <strong>2027</strong>.</p><p>My work ranges from visual reasoning research with multimodal models to interactive dashboards, mobile apps, database optimization, and cloud-oriented systems. I enjoy understanding how technology works under the hood — and turning that understanding into useful experiences.</p><div class="mini-details"><div><span>BASED IN</span><strong>Cairo, Egypt</strong></div><div><span>FOCUS</span><strong>AI · Data · Engineering</strong></div><div><span>GRADUATING</span><strong>2027</strong></div></div></div></div>
+    </section>
+    <section class="projects-section section-shell section-divider" id="projects"><div class="section-label"><span>02</span> SELECTED WORK</div><div class="section-heading-row"><div><h2>Projects<span class="title-period">.</span></h2><p>A selected set of projects, each with a deeper look at the problem, approach, contributions and evidence.</p></div><span class="project-total" id="projectTotal">07 PROJECTS</span></div>
+      <div class="filter-row" id="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All work <span class="filter-counter">07</span></button><button class="filter" data-filter="ai" aria-pressed="false">AI / ML</button><button class="filter" data-filter="data" aria-pressed="false">Data</button><button class="filter" data-filter="software" aria-pressed="false">Software</button><button class="filter" data-filter="cloud" aria-pressed="false">Cloud</button></div>
+      <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+      <div class="project-footnote"><span class="note-asterisk">✳</span> Open any case study for its workflow, technical decisions, contribution notes and source evidence. Coursework without recovered submissions is explicitly identified.</div>
+    </section>
+    <section class="skills-section section-shell section-divider" id="skills"><div class="section-label"><span>03</span> MY TOOLBOX</div><div class="skills-intro"><h2>Tools are just the beginning<span class="title-period">.</span></h2><p>I work across research, analysis, and software development — with a curiosity for what's next.</p></div><div class="skills-grid"><div class="skill-card"><div class="skill-top"><span class="skill-ico">{ }</span><span>01</span></div><h3>Languages & development</h3><p>Python, SQL, JavaScript, Dart, HTML, CSS, React, Flutter, Node.js, Express, REST APIs</p></div><div class="skill-card"><div class="skill-top"><span class="skill-ico">✳</span><span>02</span></div><h3>Artificial intelligence</h3><p>PyTorch, Hugging Face Transformers, scikit-learn, LSTMs, DistilBERT, computer vision, vision-language models</p></div><div class="skill-card"><div class="skill-top"><span class="skill-ico">▦</span><span>03</span></div><h3>Data & visualization</h3><p>pandas, PostgreSQL, MongoDB, Parquet, Plotly, Dash, Power BI, data preprocessing and evaluation</p></div><div class="skill-card"><div class="skill-top"><span class="skill-ico">☁</span><span>04</span></div><h3>Cloud & workflow</h3><p>AWS course-project architecture, Firebase, Firestore, Docker, Git/GitHub, Google Colab</p></div></div></section>
+    <section class="experience-section section-shell section-divider" id="experience"><div class="section-label"><span>04</span> THE JOURNEY</div><div class="section-heading-row"><h2>Experience & education<span class="title-period">.</span></h2></div><div class="timeline"><div class="timeline-row"><span class="timeline-date">2026 — PRESENT</span><div><h3>Freelance Data Engineer</h3><p>PaySky · Data-related technical assignments and analytical programming work.</p></div><span class="timeline-type">EXPERIENCE</span></div><div class="timeline-row"><span class="timeline-date">2024 — PRESENT</span><div><h3>Freelance Web Developer</h3><p>Web interfaces, responsive layouts, UI refinements, and JavaScript interaction.</p></div><span class="timeline-type">EXPERIENCE</span></div><div class="timeline-row"><span class="timeline-date">EXPECTED 2027</span><div><h3>B.Sc. Computer Science — Data Science</h3><p>German International University (GIU), Cairo, Egypt.</p></div><span class="timeline-type">EDUCATION</span></div></div></section>
+    <section class="contact-section section-shell section-divider" id="contact"><div class="contact-spark">✳</div><p class="section-label"><span>05</span> SAY HELLO</p><h2>Have an opportunity<br/>in mind? <em>Let's talk.</em></h2><p>I'm interested in internships where I can learn, contribute, and build meaningful technology.</p><a href="mailto:salma2021.khaled@gmail.com" class="contact-link">salma2021.khaled@gmail.com <span>↗</span></a></section>
+  </main>
+  <footer class="site-footer section-shell"><a class="brand" href="#home"><span class="brand-symbol">S<span>.</span></span><span class="brand-name">SALMA KHALED</span></a><span>DESIGNED & BUILT WITH CURIOSITY · 2026</span><a href="#home">BACK TO TOP ↑</a></footer>
+</body>
+</html>
