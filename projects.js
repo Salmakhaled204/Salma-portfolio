@@ -1,10 +1,25 @@
-/* Edit project descriptions and links here. Do not add outcomes that cannot be verified. */
-window.PORTFOLIO_PROJECTS = [
-  {number:'01', slug:'icot', title:'Image Chain-of-Thought', subtitle:'Visual reasoning research', category:['ai'], categoryLabel:'AI RESEARCH', year:'2026 — ONGOING', visual:'vision', image:'assets/projects/icot.png', imageAlt:'Illustrative cover for Image Chain-of-Thought showing selected image patches and reasoning output.', graphic:'VISUAL\nREASONING', description:'Exploring visual grounding in multimodal AI. Ran and modified image-question answering experiments to display selected image patches alongside model observations and answers; studied hallucinations, patch selection, and incomplete responses.', technologies:['Python','PyTorch','Chameleon 7B','Qwen2-VL'], status:'Research in progress', link:null},
-  {number:'02', slug:'nyc', title:'NYC Collision Insights', subtitle:'Interactive data storytelling', category:['data','software'], categoryLabel:'DATA ENGINEERING', year:'2025', visual:'dashboard', image:'assets/projects/nyc.png', imageAlt:'Dashboard-style cover for NYC Collision Insights with filters, charts, and a map panel.', graphic:'DATA\nIN MOTION', description:'Contributed to a team-built Plotly Dash dashboard for NYC collision and person-level datasets, with interactive filters, charts, map views, and Parquet-based data loading. Authored repository and integration commits.', technologies:['Python','pandas','Plotly Dash','Parquet'], status:'GitHub code available · team project', link:'https://github.com/Salmakhaled204/nyc-collisions-w25'},
-  {number:'03', slug:'local', title:'LikeALocal', subtitle:'Discover a city beyond the obvious', category:['software','ai'], categoryLabel:'MOBILE APPLICATION', year:'2026', visual:'mobile', image:'assets/projects/likealocal.png', imageAlt:'Mobile app cover showing three phone mockups for LikeALocal.', graphic:'LIKE A\nLOCAL', description:'Collaborated on a Flutter/Firebase place-discovery app. GitHub commits support contributions to authentication and user-system features, roles, moderation profiles, Firestore rules, and app integration.', technologies:['Flutter','Dart','Firebase','Firestore'], status:'GitHub code available · team project', link:'https://github.com/Salmakhaled204/likealocal-mobile'},
-  {number:'04', slug:'emotion', title:'Emotion Classification', subtitle:'Comparing NLP learning paradigms', category:['ai'], categoryLabel:'NATURAL LANGUAGE PROCESSING', year:'2026', visual:'nlp', image:'assets/projects/emotion.png', imageAlt:'NLP comparison cover for emotion classification showing text examples and model comparison cards.', graphic:'FEELING\nTHE DATA', description:'Academic team study comparing an LSTM baseline, fine-tuned DistilBERT, and prompting approaches using Phi-3 for six-class emotion classification. Explored generalization and the impact of training-data size.', technologies:['Python','LSTM','DistilBERT','Phi-3'], status:'Team notebook reviewed', link:null},
-  {number:'05', slug:'tickets', title:'Online Event Ticketing', subtitle:'Full-stack event platform', category:['software'], categoryLabel:'FULL-STACK DEVELOPMENT', year:'2025', visual:'tickets', image:'assets/projects/tickets.png', imageAlt:'Full-stack event platform cover showing event cards and a booking summary panel.', graphic:'BUILD\nTOGETHER', description:'Worked on a team-developed React/Express/MongoDB ticketing application. GitHub commits substantiate user-schema work, backend contributions, integration, and repository cleanups.', technologies:['React','Node.js','Express','MongoDB'], status:'GitHub code available · team project', link:'https://github.com/Salmakhaled204/SoftwareProject'},
-  {number:'06', slug:'jira', title:'Mini-Jira on AWS', subtitle:'Cloud-oriented task management', category:['cloud','software'], categoryLabel:'CLOUD COMPUTING', year:'2026', visual:'cloud', image:'assets/projects/jira.png', imageAlt:'Cloud computing project cover with a kanban board and AWS service stack.', graphic:'CLOUD\nWORKFLOW', description:'Cloud computing course project exploring an AWS-oriented task-management architecture. Available project materials include a Node/Express server entry point and design referencing DynamoDB, Cognito and messaging services; deployment is not independently verified.', technologies:['AWS','Node.js','Express','DynamoDB'], status:'Partial source available · coursework', link:null},
-  {number:'07', slug:'cvml', title:'Computer Vision & ML Labs', subtitle:'Academic applied AI work', category:['ai'], categoryLabel:'APPLIED AI COURSEWORK', year:'2025 — 2026', visual:'cv', image:'assets/projects/cvml.png', imageAlt:'Applied AI coursework cover with pose analysis, image captioning, and fraud detection panels.', graphic:'SEEING\nPATTERNS', description:'Completed coursework covering CNN–RNN image captioning on MS COCO, YOLOv8-based exercise pose analysis, and healthcare provider fraud detection. Project specifications are available; final source and individual results could not be verified.', technologies:['CNN / RNN','YOLOv8','Pose estimation','ML'], status:'Coursework · submissions unavailable', link:null}
-];
+
+{
+  number: '01',
+  slug: 'icot',
+  title: 'Visual Scratchpads for Multimodal Reasoning',
+  subtitle: 'Training-free counting and spatial reasoning in vision-language models',
+  category: ['ai'],
+  categoryLabel: 'AI RESEARCH · BACHELOR THESIS',
+  year: '2026 — ONGOING',
+  visual: 'vision',
+  image: 'assets/projects/icot.png',
+  imageAlt: 'Visual reasoning research using multimodal AI models and visual scratchpads.',
+  graphic: 'MULTIMODAL\nREASONING',
+  description: 'Reproduced VISER (NeurIPS 2025) using Qwen2.5-VL 3B and 7B and developed a training-free "point, then compute" approach incorporating visual self-verification and answer debiasing. On development datasets, improved counting accuracy from 10.8% to 26.7% when combined with LVLM-Count, and spatial reasoning accuracy from 60.3% to 72.3% on the 7B model. Built a reproducible evaluation framework with 1,514 locked test questions, Wilson confidence intervals, and exact McNemar significance tests.',
+  technologies: [
+    'Python',
+    'PyTorch',
+    'Qwen2.5-VL 3B & 7B',
+    'Hugging Face',
+    'Grounding DINO',
+    'SAM'
+  ],
+  status: 'Original research · Development results · Final evaluation pending',
+  link: null
+},
